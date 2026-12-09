@@ -7,6 +7,6 @@ LABEL maintainer "Jon Clausen <jclausen@ortussolutions.com>"
 LABEL repository "https://github.com/Ortus-Solutions/docker-commandbox"
 
 
-ENV BOX_SERVER_APP_CFENGINE=boxlang@1.20.0+64
+ENV BOX_SERVER_APP_CFENGINE=boxlang@1.20.1+65
 
 RUN ${BUILD_DIR}/util/warmup-server.sh

@@ -10,7 +10,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - GitHub Actions now caps Docker build matrix concurrency, reuses per-image BuildKit caches, and smoke-builds arm64 variants in pull requests
-- BoxLang image to `1.19.0+63`
 - Lucee 7 image bumped to `7.1.0+204`
 - Lucee 6 image bumped to `6.2.8+20`
 - Removed builds and support for Adobe 2021 images
@@ -28,6 +27,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added an Adobe ColdFusion regression check for `cfdocument`, `cfimage` and `cfchart` rendering, which confirmed that Adobe 2025 on Alpine does not need the removed GLib/X11 libraries.pine no longer installs GLib or X11 libraries; headless Java font/image rendering remains supported. Derived images must install any additional application or debugging dependencies they require.
 - All distributions now explicitly include `zip` and `unzip`. Ubuntu recommended packages and RHEL weak dependencies are disabled; required RHEL account tools are installed by the dependency script without the unused `util-linux` package.
 - Added clean-image dependency checks for all three distributions and both JRE/JDK variants, including headless font/image rendering.
+
+## [3.25.0]
+
+### Changed
+- Adobe ColdFusion 2025 to `2025.0.15+332116`
+- Adobe ColdFusion 2023 to `2023.0.27+331060`
+- Boxlang to `1.20.1+65`
 
 ## [3.24.0]
 
